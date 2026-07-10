@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadoo — Travel, Explore & Discover the World</title>
+    <meta name="description" content="Jadoo helps you book unforgettable trips in minutes. Discover top destinations, best flight deals, curated hotels and local events — all in one place.">
+    <meta name="theme-color" content="#FF7D68">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Jadoo — Travel, enjoy and live a new and full life">
+    <meta property="og:description" content="Book your trip in minutes, get full control for much longer.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <h1>Jadoo</h1>
+
+                <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <ul class="main-nav-items" id="mainNavItems">
+                    <li><a href="#destination_section" data-i18n="nav_destinations">Destinations</a></li>
+                    <li><a href="#book_trip_section" data-i18n="nav_hotels">Hotels</a></li>
+                    <li><a href="#services_section" data-i18n="nav_flights">Flights</a></li>
+                    <li><a href="#subscribe_section" data-i18n="nav_bookings">Bookings</a></li>
+                    <li>
+                        <select class="select_item" id="langSelect" aria-label="Tilni tanlash">
+                            <option value="en">EN</option>
+                            <option value="uz">UZ</option>
+                            <option value="ru">RU</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+    <!-- end Header -->
+
+    <!-- Content -->
+    <div class="decor">
+        <div class="container">
+            <section id="content_section" class="content_section">
+                <div class="content_info reveal">
+                    <h4 data-i18n="hero_tag">Best destinations around the world</h4>
+                    <h1 data-i18n="hero_title">Travel, enjoy and live a new and full life</h1>
+                    <p data-i18n="hero_desc">Discover breathtaking places, plan effortlessly and turn every trip into a story worth telling. Jadoo brings the whole world within easy reach.</p>
+                    <a href="#destination_section" data-i18n="hero_btn">Find out more</a>
+                </div>
+                <div class="content_image reveal">
+                    <img src="Traveller.png" alt="Illustration of a traveller with a suitcase and map" loading="lazy" width="600" height="600">
+                </div>
+            </section>
+        </div>
+    </div>
+    <!-- end Content -->
+
+    <div class="clr"></div>
+    <!-- Services -->
+    <div class="container">
+        <section id="services_section" class="services_section">
+            <h3 class="section_title reveal" data-i18n="services_title">CATEGORY</h3>
+            <h1 class="section_name reveal" data-i18n="services_name">We Offer Best Services</h1>
+            <div class="services_items">
+                <div class="services_item reveal">
+                    <div class="services_icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <h3 data-i18n="service1_title">Calculated Weather</h3>
+                    <p data-i18n="service1_desc">Real-time forecasts for every destination so you always pack and plan right.</p>
+                </div>
+                <div class="services_item reveal">
+                    <div class="services_icon"><i class="fa-solid fa-plane"></i></div>
+                    <h3 data-i18n="service2_title">Best Flights</h3>
+                    <p data-i18n="service2_desc">Compare and book the most convenient flights at the best available prices.</p>
+                </div>
+                <div class="services_item reveal">
+                    <div class="services_icon"><i class="fa-solid fa-music"></i></div>
+                    <h3 data-i18n="service3_title">Local Events</h3>
+                    <p data-i18n="service3_desc">Find concerts, festivals and hidden local gems happening near you.</p>
+                </div>
+                <div class="services_item reveal">
+                    <div class="services_icon"><i class="fa-solid fa-gear"></i></div>
+                    <h3 data-i18n="service4_title">Customization</h3>
+                    <p data-i18n="service4_desc">Tailor every trip to your own pace, budget and taste with full control.</p>
+                </div>
+            </div>
+        </section>
+        <div class="clr"></div>
+    </div>
+    <!-- end Services -->
+
+    <!-- Destination -->
+    <div class="container">
+        <section id="destination_section" class="destination_section">
+            <h3 class="section_title reveal" data-i18n="destination_title">Top Selling</h3>
+            <h1 class="section_name reveal" data-i18n="destination_name">Top Destinations</h1>
+            <div class="destination_items">
+                <div class="destination_item reveal">
+                    <img src="destination1.png" alt="Colosseum in Rome, Italy" loading="lazy" width="400" height="500">
+                    <div class="destination_item_info">
+                        <h3 data-i18n="dest1_name">Rome, Italy</h3>
+                        <span data-i18n="dest1_days">10 Days Trip</span>
+                    </div>
+                </div>
+                <div class="destination_item reveal">
+                    <img src="destination2.png" alt="Panoramic view across Europe" loading="lazy" width="400" height="500">
+                    <div class="destination_item_info">
+                        <h3 data-i18n="dest2_name">Full Europe</h3>
+                        <span data-i18n="dest2_days">28 Days Trip</span>
+                    </div>
+                </div>
+                <div class="destination_item reveal">
+                    <img src="destination3.png" alt="Big Ben and Westminster Bridge in London" loading="lazy" width="400" height="500">
+                    <div class="destination_item_info">
+                        <h3 data-i18n="dest3_name">London, UK</h3>
+                        <span data-i18n="dest3_days">12 Days Trip</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="clr"></div>
+    </div>
+    <!-- end Destination -->
+
+    <!-- Book a trip -->
+    <div class="container">
+        <section id="book_trip_section" class="book_trip_section">
+            <div class="book_trip">
+                <h3 class="section_title reveal" data-i18n="booktrip_title">Easy and Fast</h3>
+                <div class="book_trip_items">
+                    <div class="book_trip_info reveal">
+                        <h1 data-i18n="booktrip_heading">Book Your Next Trip In 3 Easy Steps</h1>
+                        <div class="groups">
+                            <div class="group">
+                                <img src="Group 1.png" alt="" loading="lazy" width="50" height="50">
+                                <h1 data-i18n="step1_title">Choose Destination</h1>
+                                <p data-i18n="step1_desc">Browse hundreds of curated destinations and pick the one that speaks to you.</p>
+                            </div>
+                            <div class="group">
+                                <img src="Group 2.png" alt="" loading="lazy" width="50" height="50">
+                                <h1 data-i18n="step2_title">Make Payment</h1>
+                                <p data-i18n="step2_desc">Pay securely in a few clicks with any card or wallet you prefer.</p>
+                            </div>
+                            <div class="group">
+                                <img src="Group 3.png" alt="" loading="lazy" width="50" height="50">
+                                <h1 data-i18n="step3_title">Reach Airport on Selected Date</h1>
+                                <p data-i18n="step3_desc">Relax — we handle the details, you just show up and fly.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book_trip_card reveal">
+                        <div class="card_img">
+                            <img src="card_img.jpg" alt="Beach view of Greece coastline" loading="lazy" width="500" height="180">
+                        </div>
+                        <div class="card_body">
+                            <h2 data-i18n="card_title">Trip To Greece</h2>
+                            <h3 data-i18n="card_sub">14-29 June | by Robbin</h3>
+                            <div class="card_body_icons">
+                                <span class="card_body_icon"><i class="fa-solid fa-leaf"></i></span>
+                                <span class="card_body_icon"><i class="fa-solid fa-map"></i></span>
+                                <span class="card_body_icon"><i class="fa-solid fa-paper-plane"></i></span>
+                            </div>
+                            <span class="card_people"><i class="fa-solid fa-city"></i> <span data-i18n="card_people">24 people going</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="clr"></div>
+    </div>
+    <!-- end Book a trip -->
+
+    <!-- Testimanials -->
+    <div class="container">
+        <section id="testimanials" class="testimanials">
+            <div class="testimanials_info reveal">
+                <h3 data-i18n="testi_title">Testimanials</h3>
+                <h1 data-i18n="testi_name">What People Say About Us</h1>
+                <div class="testi_dots">
+                    <button class="testi_dot active" data-index="0" aria-label="1-fikr"></button>
+                    <button class="testi_dot" data-index="1" aria-label="2-fikr"></button>
+                    <button class="testi_dot" data-index="2" aria-label="3-fikr"></button>
+                </div>
+            </div>
+
+            <div class="testimanials_card reveal">
+                <div class="testi_track" id="testiTrack">
+
+                    <div class="testi_slide">
+                        <div class="testimanials_card_img">
+                            <img src="Image.png" alt="Mike Taylor portrait" loading="lazy" width="180" height="220">
+                        </div>
+                        <div class="card_info1">
+                            <p data-i18n="testi1_quote">"Jadoo made planning our honeymoon effortless — every recommendation felt handpicked just for us."</p>
+                            <h2>Mike Taylor</h2>
+                            <h5 data-i18n="testi1_location">Lahore, Pakistan</h5>
+                        </div>
+                    </div>
+
+                    <div class="testi_slide">
+                        <div class="testimanials_card_img">
+                            <img src="Image.png" alt="Chris Thomas portrait" loading="lazy" width="180" height="220">
+                        </div>
+                        <div class="card_info1">
+                            <p data-i18n="testi2_quote">"As a CEO with zero free time, Jadoo booked my entire trip to Rome in under ten minutes."</p>
+                            <h2>Chris Thomas</h2>
+                            <h5 data-i18n="testi2_location">CEO of Red Button</h5>
+                        </div>
+                    </div>
+
+                    <div class="testi_slide">
+                        <div class="testimanials_card_img">
+                            <img src="Image.png" alt="Sarah Lee portrait" loading="lazy" width="180" height="220">
+                        </div>
+                        <div class="card_info1">
+                            <p data-i18n="testi3_quote">"Best travel platform I've used. Clean, fast, and the local event suggestions were a nice surprise."</p>
+                            <h2>Sarah Lee</h2>
+                            <h5 data-i18n="testi3_location">Seoul, South Korea</h5>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <div class="clr"></div>
+    </div>
+    <!-- end Testimanials -->
+
+    <!-- Logos -->
+    <div class="container">
+        <section id="logos" class="logos reveal">
+            <img src="logo1.png" alt="Partner logo 1" loading="lazy" width="130" height="40">
+            <img src="logo2.png" alt="Partner logo 2" loading="lazy" width="130" height="40">
+            <img src="logo3.png" alt="Partner logo 3" loading="lazy" width="130" height="40">
+            <img src="logo_4.png" alt="Partner logo 4" loading="lazy" width="130" height="40">
+            <img src="logo_5.png" alt="Partner logo 5" loading="lazy" width="130" height="40">
+        </section>
+        <div class="clr"></div>
+    </div>
+    <!-- end Logos -->
+
+    <!-- Subscribe -->
+    <div class="container">
+        <section id="subscribe_section" class="subscribe_section reveal">
+            <h1 data-i18n="subscribe_heading">Subscribe to get information, latest news and other interesting offers about Jadoo</h1>
+            <form id="subscribeForm" class="subscribe_form" novalidate>
+                <div class="subscribe_input_wrap">
+                    <input class="email" id="subscribeEmail" type="email" data-i18n-placeholder="subscribe_placeholder" placeholder="Your email" required>
+                    <span class="field_error" id="emailError"></span>
+                </div>
+                <button class="subscribe" type="submit" data-i18n="subscribe_btn">Subscribe</button>
+            </form>
+            <p class="subscribe_success" id="subscribeSuccess" data-i18n="subscribe_success">Thank you! Please check your inbox to confirm.</p>
+        </section>
+        <div class="clr"></div>
+    </div>
+    <br>
+    <!-- Footer -->
+    <div class="container">
+        <section id="footer" class="footer">
+            <div class="desc">
+                <h1>Jadoo.</h1>
+                <p data-i18n="footer_desc">Book your trip in minutes, get full control for much longer.</p>
+            </div>
+
+            <div class="nav_columns">
+                <ul>
+                    <li>
+                        <a href="#" data-i18n="footer_company">Company</a>
+                        <ul class="nav_columns_2">
+                            <li><a href="#" data-i18n="footer_about">About</a></li>
+                            <li><a href="#" data-i18n="footer_careers">Careers</a></li>
+                            <li><a href="#" data-i18n="footer_mobile">Mobile</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" data-i18n="footer_contact">Contact</a>
+                        <ul class="nav_columns_2">
+                            <li><a href="#" data-i18n="footer_help">Help/FAQ</a></li>
+                            <li><a href="#" data-i18n="footer_press">Press</a></li>
+                            <li><a href="#" data-i18n="footer_affiliates">Affiliates</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" data-i18n="footer_more">More</a>
+                        <ul class="nav_columns_2">
+                            <li><a href="#" data-i18n="footer_airlinefees">Airline fees</a></li>
+                            <li><a href="#" data-i18n="footer_airline">Airline</a></li>
+                            <li><a href="#" data-i18n="footer_lowfare">Low fare tips</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="outbound">
+                <div class="discover">
+                    <a href="#" class="discover_icon" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="#" class="discover_icon" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="discover_icon" aria-label="Twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                </div>
+                <div class="social">
+                    <h4 data-i18n="footer_discover">Discover our app</h4>
+                    <img src="Google Play.png" alt="Get it on Google Play" loading="lazy" width="130" height="40">
+                    <img src="Play Store.png" alt="Download on the App Store" loading="lazy" width="130" height="40">
+                </div>
+            </div>
+            <div class="clr"></div>
+        </section>
+        <a href="index.html" class="jadoo" data-i18n="footer_rights">All rights reserved © Jadoo.co</a>
+    </div>
+    <!-- end Footer -->
+
+    <script src="script.js"></script>
+</body>
+</html>
